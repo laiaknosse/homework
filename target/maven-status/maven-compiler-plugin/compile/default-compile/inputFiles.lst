@@ -1,5 +1,11 @@
-C:\IdeaProjects\homework\homework\src\main\java\com\example\mock\dto\LoginResponse.java
-C:\IdeaProjects\homework\homework\src\main\java\com\example\mock\MockApplication.java
-C:\IdeaProjects\homework\homework\src\main\java\com\example\mock\dto\StatusResponse.java
-C:\IdeaProjects\homework\homework\src\main\java\com\example\mock\controller\ApiController.java
-C:\IdeaProjects\homework\homework\src\main\java\com\example\mock\dto\LoginRequest.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\exception\GlobalExceptionHandler.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\dto\UserRequest.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\dto\LoginRequest.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\controller\ApiController.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\dto\StatusResponse.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\exception\UserNotFoundException.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\db\DataBaseWorker.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\model\User.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\dto\ErrorResponse.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\dto\LoginResponse.java
+C:\IdeaProjects\homework\homework\src\main\java\com\example\mockservice\MockApplication.java

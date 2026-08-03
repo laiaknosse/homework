@@ -1,4 +1,4 @@
-package com.example.mock.dto;
+package com.example.mockservice.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

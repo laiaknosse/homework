@@ -1,4 +1,4 @@
-package com.example.mock.dto;
+package com.example.mockservice.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;
