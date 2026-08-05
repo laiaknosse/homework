@@ -3,11 +3,13 @@ package com.example.mockservice.controller;
 import com.example.mockservice.db.DataBaseWorker;
 import com.example.mockservice.dto.UserRequest;
 import com.example.mockservice.exception.UserNotFoundException;
+import com.example.mockservice.file.FileWorker;
 import com.example.mockservice.model.User;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -24,6 +26,8 @@ public class ApiController {
     private static final int MAX_DELAY_MS = 2000;
 
     private final DataBaseWorker dataBaseWorker;
+    private final FileWorker fileWorker;
+
 
     @GetMapping("/{login}")
     public ResponseEntity<User> getUser(@PathVariable String login) {
@@ -34,8 +38,12 @@ public class ApiController {
         if (user == null) {
             throw new UserNotFoundException(login);
         }
+
+        fileWorker.writeUserToFile(user);   // ← только эта строка новая
+
         return ResponseEntity.ok(user);
     }
+
 
     @PostMapping
     public ResponseEntity<User> createUser(@Valid @RequestBody UserRequest request) {
@@ -53,6 +61,14 @@ public class ApiController {
         log.info("Вставлено строк: {}", rows);
 
         return ResponseEntity.status(HttpStatus.CREATED).body(user);
+    }
+
+    @GetMapping("/random")
+    public ResponseEntity<String> getRandomUser() {
+        String randomLine = fileWorker.readRandomLine();
+        return ResponseEntity.ok()
+                .contentType(MediaType.APPLICATION_JSON)
+                .body(randomLine);
     }
 
     private void simulateDelay() {
