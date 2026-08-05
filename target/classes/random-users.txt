@@ -1,0 +1,10 @@
+{"login": "user_329", "password": "pass_329", "email": "user_329@example.com"}
+{"login": "user_403", "password": "pass_403", "email": "user_403@example.com"}
+{"login": "user_407", "password": "pass_407", "email": "user_407@example.com"}
+{"login": "user_615", "password": "pass_615", "email": "user_615@example.com"}
+{"login": "user_640", "password": "pass_640", "email": "user_640@example.com"}
+{"login": "user_744", "password": "pass_744", "email": "user_744@example.com"}
+{"login": "user_810", "password": "pass_810", "email": "user_810@example.com"}
+{"login": "user_821", "password": "pass_821", "email": "user_821@example.com"}
+{"login": "user_841", "password": "pass_841", "email": "user_841@example.com"}
+{"login": "user_890", "password": "pass_890", "email": "user_890@example.com"}
